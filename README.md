@@ -13,13 +13,17 @@
 
 ```
 zuel-handbook-skill/
-├── SKILL.md                  # Skill 定义（YAML name/description + 指令）
+├── skill.md                  # Skill 定义（YAML name/description/license + 指令）
 ├── data/
 │   └── zuel-handbook.md      # 校园手册主数据文件
 ├── docs/
 │   └── AUDIT.md              # 内容时效性筛查报告
-└── zuel-handbook-skill.zip   # 打包好的 Skill 安装包
+└── zuel-handbook-skill.zip   # 打包好的 Skill 安装包（首层直接为 skill.md/LICENSE/data/docs）
 ```
+
+## 关联到 Marvis
+
+在 Marvis 的「链接添加」中，Skill 链接填本仓库根地址即可。为保证审核通过，`zuel-handbook-skill.zip` 首层直接是 `skill.md`、`LICENSE`、`data/`、`docs/`，其中 `skill.md` 的 YAML 头已含 `license: MIT` 声明。
 
 ## 安装到 Marvis
 
