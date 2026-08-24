@@ -30,3 +30,9 @@ zuel-handbook-skill/
 ## 说明
 
 - 手册中的政策、金额、时间等信息以最新官方通知为准，如有变动请以学校当年发布的通知为准
+
+## License
+
+This Skill is licensed under the MIT License. The complete license text is included in [LICENSE](LICENSE).
+
+SPDX-License-Identifier: MIT
