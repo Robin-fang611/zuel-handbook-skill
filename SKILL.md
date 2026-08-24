@@ -48,3 +48,9 @@ description: 中南财经政法大学（财大 / 中南大 / ZUEL）校园手册
 - 本资料为民间非官方整理版，回答时不要冒充学校官方口径；
 - 时效性已做一轮联网核查，重点修正了助学贷款额度（12000→20000 元/年）与利率（LPR 减 30→70 基点）、体测标准版本（2007→2014 修订）、城际票价口径，详见 `docs/AUDIT.md`；
 - 建议每年 6–8 月（招生季前）对金额与政策类条目复查一轮。
+
+## License
+
+This Skill is licensed under the MIT License. The complete license text is included in [LICENSE](LICENSE).
+
+SPDX-License-Identifier: MIT
